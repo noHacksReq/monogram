@@ -20,9 +20,10 @@ function hideCookeBan() {
 <section>
     <div :class="{ hide: show, show: !show}" class="cookieBanner"
     data-test="cookieBanner">
-        <div class="cookieCont">
+        <div class="cookieCont"
+        data-test="cookieCont">
             <p>Cookies help us deliver our services.</p>
-            <p> By using this website you agree to our use of cookies.</p>
+            <p>By using this website you agree to our use of cookies.</p>
             <a class="learnLink" 
              href="https://monogramcc.com/privacy/"
              title="Read our Privacy Policy">Learn More</a>

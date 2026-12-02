@@ -7,6 +7,13 @@ export class LocatorPage {
     readonly addressCont: Locator;
     readonly addressTitle: Locator;
     readonly addressField: Locator;
+
+    //cookie banner loactors
+    readonly cookieBanner: Locator;
+    readonly cookieCont: Locator;
+    readonly cookieLearnMore: Locator;
+    readonly cookieConfirmBtn: Locator;
+
     //quick links list
     readonly quickLinks: Locator;
     readonly homeLink: Locator;
@@ -56,6 +63,13 @@ export class LocatorPage {
         this.addressCont = page.getByTestId('address');
         this.addressTitle = page.getByTestId('addressTitle');
         this.addressField = page.getByTestId('addressField');
+
+        // cookie banner locators
+        this.cookieBanner = page.locator('[data-test="cookieBanner"]');
+        this.cookieCont = page.locator('[data-test="cookieCont"]');
+        this.cookieLearnMore = page.getByRole('link', {name: 'Learn More'});
+        this.cookieConfirmBtn = page.getByRole('button', {name: 'I Understand'});
+        
         // quick links list
         this.quickLinks = page.getByTestId('quickLinks');
         this.homeLink = page.getByTestId('quickLinksLi')
