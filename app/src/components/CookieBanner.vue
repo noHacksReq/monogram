@@ -19,9 +19,9 @@ function hideCookeBan() {
   
 <section>
     <div :class="{ hide: show, show: !show}" class="cookieBanner"
-    data-test="cookieBanner">
+    data-testid="cookieBanner">
         <div class="cookieCont"
-        data-test="cookieCont">
+        data-testid="cookieCont">
             <p>Cookies help us deliver our services.</p>
             <p>By using this website you agree to our use of cookies.</p>
             <a class="learnLink" 

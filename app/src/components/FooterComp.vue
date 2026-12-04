@@ -10,10 +10,10 @@ import { Camera, BirdAlt, Pacman, Play } from '@boxicons/vue';
   <CookieBanner />
 
   <footer class="mainFooter"
-  data-test="mainFooter"
+  data-testid="mainFooter"
   title="mainFooter">
     <div class="monoInfo"
-    data-test='monoInfo'>
+    data-testid='monoInfo'>
       <div class="address"
       data-testid="address">
         <p data-testid="addressTitle"
