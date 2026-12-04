@@ -2,6 +2,7 @@ import { Page, Locator } from '@playwright/test';
 
 export class LocatorPage {
     readonly page: Page;
+    
     //footer locators
     readonly mainFooter: Locator;
     readonly addressCont: Locator;
@@ -65,8 +66,8 @@ export class LocatorPage {
         this.addressField = page.getByTestId('addressField');
 
         // cookie banner locators
-        this.cookieBanner = page.locator('[data-test="cookieBanner"]');
-        this.cookieCont = page.locator('[data-test="cookieCont"]');
+        this.cookieBanner = page.getByTestId('cookieBanner');
+        this.cookieCont = page.getByTestId('cookieCont');
         this.cookieLearnMore = page.getByRole('link', {name: 'Learn More'});
         this.cookieConfirmBtn = page.getByRole('button', {name: 'I Understand'});
         
@@ -83,12 +84,12 @@ export class LocatorPage {
         .getByRole('listitem').filter( { hasText: 'Download' });
         
         // help list
-        this.helpList = page.locator('[data-test="mainFooter"]').getByText('help');
-        this.FAQ = page.locator('[data-test="mainFooter"]')
+        this.helpList = page.getByTestId('mainFooter').getByText('help');
+        this.FAQ = page.getByTestId('mainFooter')
         .getByRole('listitem').filter({hasText: 'FAQ'});
-        this.supportCent = page.locator('[data-test="mainFooter"]')
+        this.supportCent = page.getByTestId('mainFooter')
         .getByRole('listitem').filter({hasText: 'Support Center'});
-        this.shipNSales = page.locator('[data-test="mainFooter"]')
+        this.shipNSales = page.getByTestId('mainFooter')
         .getByRole('listitem').filter( {hasText: 'Shipping and Sales'});
 
         // info list
