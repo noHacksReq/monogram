@@ -49,9 +49,7 @@ import ProdCardComp from './ProdCardComp.vue';
 
 <style>
 
-* {
-    outline: 1px solid red;
-}
+
 
 
 .prodContainer {

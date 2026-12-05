@@ -36,9 +36,7 @@ defineProps<{
 
 <style>
 
-* {
-    outline: 1px solid red;
-}
+
 
 .prodCardContainer {
    
