@@ -6,17 +6,18 @@ import { ref } from 'vue'
 
 <template>
   <section class="navbar"
-  data-test="header">
+  data-testid="header">
     <a id="monogram" href="https://www.frontendpractice.com/projects/monogram" target="_blank"
-    data-test="monogramLink">Monogram</a>
+    data-testid="monogramLink">Monogram</a>
     <ul class="navbar-list"
-    data-test="navbar-list">
-        <li>how it works</li>
+    data-testid="navbar-list">
+        <li><a target="_blank" href="https://monogramcc.com/how-it-works/">how it works</a></li>
         <li>workflows</li>
-        <li>blog</li>
-        <li>support</li>
-        <li>shop</li>
-        <li>USD</li>
+        <li><a target="_blank" href="https://monogramcc.com/download/">downloads</a></li>
+        <li><a target="_blank" href="https://monogramcc.com/blog/">blog</a></li>
+        <li><a target="_blank" href="https://support.monogramcc.com/">support</a></li>
+        <li><a target="_blank" href="https://monogramcc.com/shop/">shop</a></li>
+        <li data-testid="currency">USD</li>
     </ul>
   </section>
 
@@ -26,6 +27,15 @@ import { ref } from 'vue'
 <style>
 
 * {
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbar-list a:visited {
+    color: #ff8b68;
     
 }
 
@@ -39,6 +49,7 @@ import { ref } from 'vue'
 
     border-radius: 2px;
     z-index: 10;
+    
 }
 
 .navbar-list {
@@ -47,6 +58,7 @@ import { ref } from 'vue'
     list-style: none;
     width: 48%;
     padding-right: 2%;
+    
 }
 
 #monogram{

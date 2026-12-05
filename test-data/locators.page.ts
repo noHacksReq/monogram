@@ -2,6 +2,18 @@ import { Page, Locator } from '@playwright/test';
 
 export class LocatorPage {
     readonly page: Page;
+
+    //header locators
+    readonly header: Locator;
+    readonly monoLink: Locator;
+    readonly navBarList: Locator;
+    readonly howItWorks: Locator;
+    readonly workflows: Locator;
+    readonly downloads: Locator;
+    readonly blog: Locator;
+    readonly support: Locator;
+    readonly shop: Locator;
+    readonly currency: Locator;
     
     //footer locators
     readonly mainFooter: Locator;
@@ -58,6 +70,18 @@ export class LocatorPage {
 
     constructor(page: Page){
         this.page = page;
+
+        // header locators
+        this.header = page.getByTestId('header');
+        this.monoLink = page.getByTestId('monogramLink');
+        this.navBarList = page.getByTestId('navbar-list');
+        this.howItWorks = page.getByTestId('navbar-list').getByText('how it works');
+        this.workflows = page.getByTestId('navbar-list').getByText('workflows');
+        this.downloads = page.getByTestId('navbar-list').getByText('downloads');
+        this.blog = page.getByTestId('navbar-list').getByText('blog');
+        this.support = page.getByTestId('navbar-list').getByText('support');
+        this.shop = page.getByTestId('navbar-list').getByText('shop');
+        this.currency = page.getByTestId('navbar-list').getByTestId('currency');
        
         // footer locators
         this.mainFooter = page.getByTitle('mainFooter');
