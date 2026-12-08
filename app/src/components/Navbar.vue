@@ -30,14 +30,17 @@ import { ref } from 'vue'
     
 }
 
-a {
+a, li {
     text-decoration: none;
+    color: #ff8b68;
 }
+
 
 .navbar-list a:visited {
     color: #ff8b68;
     
 }
+
 
 .navbar {
     margin: 10px 2% 0 2%;
@@ -45,7 +48,7 @@ a {
     justify-content: space-between;
     align-items: center;
     background-color: #1a2456;
-    color: #ff8b68;
+    
 
     border-radius: 2px;
     z-index: 10;

@@ -48,7 +48,7 @@ export class LocatorPage {
     readonly termsOfSale: Locator;
     readonly pressKit: Locator;
     //subscribe section
-    readonly subscribe: Locator;
+    readonly subscribeFooter: Locator;
     readonly subscribeTitle: Locator;
     readonly subscribeMsg: Locator;
     readonly subscribeEmailField: Locator;
@@ -132,7 +132,7 @@ export class LocatorPage {
         .getByRole('listitem').filter({ hasText: 'Press Kit'});
 
         //subscribe sectopn
-        this.subscribeCont = page.getByTestId('subscribeFooter');
+        this.subscribeFooter = page.getByTestId('subscribeFooter');
         this.subscribeTitle = page.getByTestId('subscribeFooter').getByText('SUBSCRIBE TO MONOGRAM');
         this.subscribeMsg = page.getByTestId('subscribeFooter')
         .getByText('Master productivity with Creative Console and get all the latest Monogram news.');
