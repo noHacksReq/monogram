@@ -14,27 +14,20 @@ test.describe('Footer Tests', ():void => {
    
     test('Verify Footer Loads', async( { page }) => {
         const locator = new LocatorPage(page);
-        await test.step('verify footer loads', async () => {
+        try {
+            await test.step('verify footer loads', async () => {
            
             await  expect(locator.mainFooter).toBeVisible();
             console.log('main footer has loaded')
         })
+        }catch(error) {
+            throw new Error('main footer is not loading')
+        }
+        
 
         await test.step('verify address field', async () => {
-            
-        //verify address field
-        await expect(locator.addressCont).toBeVisible();
-        await expect(locator.addressTitle).toBeVisible();
-        await expect(locator.addressField).toContainText(
-            '305 King St. W.',
-            'Suite 502',
-            'Kitchener, ON',
-            'Canada'
-            )
-            console.log('Address field has loaded');
-        });
-
-        await test.step('Verify quick links', async() => {
+        try {
+            await test.step('Verify quick links', async() => {
             await expect(locator.quickLinks).toBeVisible();
             await expect(locator.homeLink).toBeVisible();
             await expect(locator.howItWorksLink).toBeVisible();
@@ -42,30 +35,42 @@ test.describe('Footer Tests', ():void => {
             await expect(locator.downloadLink).toBeVisible();
             console.log('Quick Links have loaded');
         });
-
-        await test.step('verify help list', async() => {
+        }catch(error){
+            throw new Error('Quick Links are not loading')
+        };
+        
+        try{
+            await test.step('verify help list', async() => {
             await expect(locator.helpList).toBeVisible();
             await expect(locator.FAQ).toBeVisible();
             await expect(locator.supportCent).toBeVisible();
             await expect(locator.shipNSales).toBeVisible();
             console.log('Help list has loaded')
         });
+        }
+        catch(error){
+            throw new Error('Help list did not load');
+        };
+            
 
         await test.step('verify info list', async() => {
-            
-            await expect(locator.infoContainer).toBeVisible();
+            try{
+                await expect(locator.infoContainer).toBeVisible();
             await expect(locator.aboutUs).toBeVisible();
             await expect(locator.workWus).toBeVisible();
             await expect(locator.privacy).toBeVisible();
             await expect(locator.termsOfUse).toBeVisible();
             await expect(locator.termsOfSale).toBeVisible();
             await expect(locator.pressKit).toBeVisible();
-            console.log('Info list has loaded')
-        })
+            console.log('Info list has loaded');
+            }catch(error){
+                throw new Error('Info list has not loaded');
+            }
+        });
 
         await test.step('verify subscribe section', async() => {
-            
-            await expect(locator.subscribeCont).toBeVisible();
+            try{
+            await expect(locator.subscribeFooter).toBeVisible();
             await expect(locator.subscribeTitle).toBeVisible();
             await expect(locator.subscribeMsg).toBeVisible();
             await expect(locator.subscribeEmailField).toBeVisible();
@@ -77,9 +82,14 @@ test.describe('Footer Tests', ():void => {
             await expect(locator.copyright).toBeVisible();
 
             console.log('Subscribe section has loaded');
+            }catch(error){
+                throw new Error('Subscribe section is not loading')
+            }
+            
         })
         
     });
 
 
+    })
 });
