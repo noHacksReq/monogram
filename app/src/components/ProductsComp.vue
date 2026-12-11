@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import ProdCardComp from './ProdCardComp.vue';
+import MidProdComp from './MidProdComp.vue'
 
 
 
@@ -8,8 +9,9 @@ import ProdCardComp from './ProdCardComp.vue';
 </script>
 
 <template>
-    
-  <section class="prodContainer"
+
+  <div>
+    <section class="topProdContainer"
   data-testid="prodContainer">
         <div class="prod">
             <ProdCardComp 
@@ -40,19 +42,21 @@ import ProdCardComp from './ProdCardComp.vue';
             prod-desc="Prod Card 4 description"
             img-alt-text="Prod Card 4 image"
             />
-            
         </div>
   </section>
+  <section class="midProdContainer">
+    <MidProdComp />
+  </section>
+  </div>
+  
+  
 
  
 </template>
 
 <style>
 
-
-
-
-.prodContainer {
+.topProdContainer {
     display: flex;
     justify-content: center;
     position: relative;
@@ -64,6 +68,11 @@ import ProdCardComp from './ProdCardComp.vue';
 .prod {
    display: flex;
    flex-wrap: wrap;
+}
+
+.midProdContainer {
+    width: 98vw;
+    height: 30vh;
 }
 
 

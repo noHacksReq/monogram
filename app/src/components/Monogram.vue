@@ -15,3 +15,7 @@ import FooterComp from './FooterComp.vue';
     <FooterComp />
 
 </template>
+
+<style>
+    
+</style>
