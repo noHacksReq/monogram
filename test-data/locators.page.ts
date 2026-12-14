@@ -108,12 +108,12 @@ export class LocatorPage {
         .getByRole('listitem').filter( { hasText: 'Download' });
         
         // help list
-        this.helpList = page.getByTestId('mainFooter').getByText('help');
-        this.FAQ = page.getByTestId('mainFooter')
+        this.helpList = page.getByTestId('helpList').getByText('help');
+        this.FAQ = page.getByTestId('helpList')
         .getByRole('listitem').filter({hasText: 'FAQ'});
-        this.supportCent = page.getByTestId('mainFooter')
+        this.supportCent = page.getByTestId('helpList')
         .getByRole('listitem').filter({hasText: 'Support Center'});
-        this.shipNSales = page.getByTestId('mainFooter')
+        this.shipNSales = page.getByTestId('helpList')
         .getByRole('listitem').filter( {hasText: 'Shipping and Sales'});
 
         // info list

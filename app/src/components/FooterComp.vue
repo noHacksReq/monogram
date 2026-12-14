@@ -7,7 +7,7 @@ import { Camera, BirdAlt, Pacman, Play } from '@boxicons/vue';
 
 <template>
   
-  <CookieBanner />
+  
 
   <footer class="mainFooter"
   data-testid="mainFooter"
@@ -47,7 +47,8 @@ import { Camera, BirdAlt, Pacman, Play } from '@boxicons/vue';
           </li>
           </ul>
       </div>
-      <div class="help">
+      <div class="help"
+      data-testid="helpList">
         <p>HELP</p>
         <ul>
           <li>
@@ -131,6 +132,7 @@ import { Camera, BirdAlt, Pacman, Play } from '@boxicons/vue';
         
       
     </div>
+    <CookieBanner />
   </footer>
 
  
@@ -143,7 +145,9 @@ import { Camera, BirdAlt, Pacman, Play } from '@boxicons/vue';
 }
 
 .mainFooter {
-  position: sticky;
+  display: block;
+  
+  bottom: -4px;
   height: 300px;
   width: 100%;
   background-color: #1a2456;
