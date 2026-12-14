@@ -39,18 +39,20 @@ test.describe('Footer Tests', ():void => {
             throw new Error('Quick Links are not loading')
         };
         
-        try{
+        
             await test.step('verify help list', async() => {
+        try{
+            
             await expect(locator.helpList).toBeVisible();
             await expect(locator.FAQ).toBeVisible();
             await expect(locator.supportCent).toBeVisible();
             await expect(locator.shipNSales).toBeVisible();
             console.log('Help list has loaded')
-        });
         }
-        catch(error){
+    catch(error){
             throw new Error('Help list did not load');
-        };
+        };});
+        
             
 
         await test.step('verify info list', async() => {

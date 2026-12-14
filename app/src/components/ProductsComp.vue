@@ -1,9 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import ProdCardComp from './ProdCardComp.vue';
-import MidProdComp from './MidProdComp.vue'
-
-
 
 
 </script>
@@ -45,7 +42,7 @@ import MidProdComp from './MidProdComp.vue'
         </div>
   </section>
   <section class="midProdContainer">
-    <MidProdComp />
+    
   </section>
   </div>
   

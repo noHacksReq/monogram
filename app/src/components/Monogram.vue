@@ -3,6 +3,7 @@ import { ref } from 'vue'
 import Navbar from './Navbar.vue';
 import HeroComp from './HeroComp.vue';
 import PoductsComp from './ProductsComp.vue';
+import MidProdComp from './MidProdComp.vue'
 import FooterComp from './FooterComp.vue';
 
 </script>
@@ -12,6 +13,7 @@ import FooterComp from './FooterComp.vue';
     <Navbar/>
     <HeroComp />
     <PoductsComp />
+    <MidProdComp />
     <FooterComp />
 
 </template>
