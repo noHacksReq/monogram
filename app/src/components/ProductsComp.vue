@@ -69,7 +69,7 @@ import ProdCardComp from './ProdCardComp.vue';
 
 .midProdContainer {
     width: 98vw;
-    height: 30vh;
+   
 }
 
 
